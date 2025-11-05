@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git status:*)",
+      "Bash(python:*)",
+      "Bash(pytest:*)",
+      "Read(main/**/*)",
+      "Read(plan/**/*)",
+      "Read(docs/**/*)",
+      "Read(tdd/**/*)",
+      "Read(worklog/**/*)"
+    ],
+    "deny": [
+      "Bash(rm -rf /:*)",
+      "Write(douban_dataset/**/*)",
+      "Write(PARE-main/**/*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Write(main/**/*)",
+      "Edit(main/**/*)"
+    ]
+  },
+  "model": "sonnet"
+}
